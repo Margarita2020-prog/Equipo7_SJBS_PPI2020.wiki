@@ -10,14 +10,7 @@ _Declaración del problema e identificación de la solución:_
 
 -Identificación de los interesados
 
--Visión del producto
+-Visión del producto 
+(Tablero)
 
 -Validación con al menos 5 usuarios
-
--Pitch de identificación del problema a resolver
-
-
-**Informe:** Declaración del problema e identificación de la solución - tablero Scrum
-
-
-Modulo responsable IR
