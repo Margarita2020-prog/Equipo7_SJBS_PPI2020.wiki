@@ -4,15 +4,15 @@ _Declaración del problema e identificación de la solución:_
 
 ![](http://dinamica-de-sistemas.com/revista/1215v9.jpg)
 
--Diagrama de espina de pescado
+### -Diagrama de espina de pescado
 
-## -Declaración de la situación del problema
+### ## -Declaración de la situación del problema
 
 La información de la vida estudiantil de los estudiantes siempre ha sido primordial para los padres de familia, maestros, directivos e incluso para ellos mismos, y desde nuestra perspectiva al haber estudiado 11 años podemos concluir en un mismo comentario que la información muchas veces no es clara y es fácil perderle puesto que el medio más común de entregarla es por medio de un papel que si es entregado a un niño de sexto tiene muchas posibilidades de ser perdido, un ejemplo de esto sería cuando un estudiante de x grado es citado y por temor a ser castigado no entrega la información requerida a sus padres, lo que puede ocasionar en muchas ocasiones malentendidos de ambas partes al ver el resultado final de un período o año escolar.
 
--Identificación de los interesados
+### -Identificación de los interesados
 
--Visión del producto 
-(Tablero)
+### -Visión del producto 
+### (Tablero)
 
--Validación con al menos 5 usuarios
+### -Validación con al menos 5 usuarios
