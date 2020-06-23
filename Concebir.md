@@ -11,6 +11,10 @@ _Declaración del problema e identificación de la solución:_
 La información de la vida estudiantil de los estudiantes siempre ha sido primordial para los padres de familia, maestros, directivos e incluso para ellos mismos; desde nuestra perspectiva al haber estudiado 11 años podemos concluir en un mismo comentario, la información muchas veces no es clara y es fácil perderle puesto que el medio más común de entregarla es por medio de un papel que si es entregado a un niño de sexto tiene muchas posibilidades de ser perdido, un ejemplo de esto sería cuando un estudiante de x grado es citado y por temor a ser castigado no entrega la información requerida a sus padres, lo que puede ocasionar en muchas ocasiones malentendidos de ambas partes al ver el resultado final de un período o año escolar.
 
 ### -Identificación de los interesados
+![](https://i.ibb.co/Gtj7VF0/Captura.png)
+![](https://i.ibb.co/7yYhF4G/Captura1.png)
+![](https://i.ibb.co/tH58WxL/Captura2.png)
+![](https://i.ibb.co/NnyJ5Nq/Captura4.png)
 
 ### -Visión del producto 
 ### (Tablero)
