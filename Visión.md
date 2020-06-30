@@ -6,9 +6,10 @@ Ya que notamos que muchas veces la información se pierde o se les olvida a los 
 
 <table>
   <tr>
-    <td>Celda 1</td>
+    <td>sdkjfhSDLKJFHALSKDJFHLDS</td>
     <td>Celda 2</td>
     <td>Celda 3</td>
+    <td>otra celda</td>
   </tr>
   <tr>
     <td>Celda 4</td>
