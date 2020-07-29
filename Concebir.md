@@ -5,8 +5,7 @@ _Declaración del problema e identificación de la solución:_
 ![](http://dinamica-de-sistemas.com/revista/1215v9.jpg)
 
 ### -Diagrama de espina de pescado
-
-![](https://lh3.googleusercontent.com/bdTyIQ5jsWdUJnZMrMx3gIzRMax6D4RZzyY8mFseRTSH2ASL2XL38aLO_5HdFkrCiRBhvEOsQEq6wf-8HcJQtgpDZ0qtkBJv4j3jg6SvQctT7GA4gLUHZCdF7pjwvOQL8625bleP7cdTPLvS28RDXUqgby23jQCpy5KbtUt3mYNEPclcXImFXkyUCiSaaRQK0t150jsLI28_qdqc1gJmHVoSCTnoL9uuDJjZEYzbU2_VnkSVhnbpAKv9g_rH1oWDX8d8jEOHyDF_KcY9-A5CyXNXDUMxujzCgvB0-uFp5kd_nGi5_J939iJXG4qqVic6RnK4xG_5eba1SFvNSRKmaFc6jsVGYSzD3ygWWagJJUMfFtkHzuSe1-Fw1c2uAN1nETYur0M3yPiw5X8hWK5fkP3NXJGTmYWEi7HDAlKc5kwnUs6Snl_RelRM8rJsxk2tClnuZWCSBfMkIA6-JtJeNdZg-7kjaRpZ6Rr1fywRMPe5h8U7m6blJkgCe9DURySOzliQ22HKMRzpHzyN68tcXsFncqEZVR9Gd335QkkUtw6brjxSOQrW3e6eFQBbZOYGT3MUBe447d0BGHWSTLY2gvTfNt8ezZ7_1_TeQ4-6Ow71uIseCnoKkuieRVbmfAuvJKCza-wBrPLyWA-EvwsdjuaihE88MxeoKf_EXa59NMD2rw41w6te_SJVo5Ob4B4=w1024-h491-no?authuser=0)
+![Diagrama](https://user-images.githubusercontent.com/30633488/88859886-4765c780-d1c0-11ea-9566-0a9bc03d626c.jpeg)
 
 ### -Declaración de la situación del problema
 
