@@ -30,5 +30,3 @@ Nuestro producto hará esa diferencia y ayudará a tener una información más c
 
 ### -Validación con al menos 5 usuarios
 
-<h2> Pitch del Proyecto </h2>
-<a href="https://drive.google.com/file/d/15GXuc_pTp8HwxDQhRVMSpUjwA7VmBTHK/view?usp=sharing"> Diapositivas Pitch del Proyecto </a>
