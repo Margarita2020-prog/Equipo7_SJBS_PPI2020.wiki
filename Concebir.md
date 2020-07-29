@@ -16,28 +16,6 @@ La información de la vida estudiantil de los estudiantes siempre ha sido primor
 ![](https://i.ibb.co/7yYhF4G/Captura1.png)
 ![](https://i.ibb.co/tH58WxL/Captura2.png)
 ![](https://i.ibb.co/NnyJ5Nq/Captura4.png)
-<table>
-  <tr>
-    <th>Hoy</th>
-    <th>Mañana</th>
-    <th>Viernes</th>
-  </tr>
-  <tr>
-    <td>Soleado</td>
-    <td>Mayormente soleado</td>
-    <td>Parcialmente nublado</td>
-  </tr>
-  <tr>
-    <td>19°C</td>
-    <td>17°C</td>
-    <td>12°C</td>
-  </tr>
-  <tr>
-    <td>E 13 km/h</td>
-    <td>E 11 km/h</td>
-    <td>S 16 km/h</td>
-  </tr>
-</table>
 
 ### -Visión del producto 
 
@@ -51,3 +29,6 @@ Nuestro producto hará esa diferencia y ayudará a tener una información más c
 ![tablero](https://user-images.githubusercontent.com/65775748/88860998-4bfca100-d1fd-11ea-80b5-2609225f63fb.PNG)
 
 ### -Validación con al menos 5 usuarios
+
+<h2> Pitch del Proyecto </h2>
+<a href="https://drive.google.com/file/d/15GXuc_pTp8HwxDQhRVMSpUjwA7VmBTHK/view?usp=sharing"> Diapositivas Pitch del Proyecto </a>
