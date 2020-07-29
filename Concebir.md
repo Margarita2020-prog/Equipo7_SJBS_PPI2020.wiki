@@ -48,7 +48,6 @@ Nuestro proyecto se llama InfoSalle y es una plataforma académica que va más a
 A diferencia de la mayoría de las plataformas académicas, son de notas y seguimientos académicos del estudiante
 Nuestro producto hará esa diferencia y ayudará a tener una información más clara y a tiempo
 
-### (Tablero)
 ![tablero](https://user-images.githubusercontent.com/65775748/88860998-4bfca100-d1fd-11ea-80b5-2609225f63fb.PNG)
 
 ### -Validación con al menos 5 usuarios
