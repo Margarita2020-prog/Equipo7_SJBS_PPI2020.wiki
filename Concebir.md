@@ -31,3 +31,6 @@ Nuestro producto hará esa diferencia y ayudará a tener una información más c
 ### -Validación con al menos 5 usuarios
 
 ![Validaciones](https://user-images.githubusercontent.com/67111331/88865492-ab42bd00-d1cd-11ea-8fe7-2606a9e2262b.jpeg)
+
+### -Ejemplo de como subir una imagen a github
+![Diagrama](https://user-images.githubusercontent.com/30633488/88867611-98cb8200-d1d3-11ea-87bb-d4fa4d098f02.jpeg)
