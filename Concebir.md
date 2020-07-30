@@ -17,7 +17,7 @@ La información de la vida estudiantil de los estudiantes siempre ha sido primor
 ![](https://i.ibb.co/tH58WxL/Captura2.png)
 ![](https://i.ibb.co/NnyJ5Nq/Captura4.png)
 
-### -Visión del producto 
+### -Tablero Visión del producto 
 
 Es un proyecto que garantiza  una buena fuente de información, tanto para la institución como para los padres de familia y estudiantes
 Que tiene la necesidad de contener información clara de la institución, como por ejemplo salidas pedagógicas, reuniones de padres, entrega de notas, etc.
