@@ -41,3 +41,5 @@ Nuestro producto hará esa diferencia y ayudará a tener una información más c
 
 ## Ya que notamos que muchas veces la información se pierde o se les olvida a los estudiantes, también hay casos en los que el estudiante puede entender mal la información y llevarla así a sus padres Nuestro proyecto se llama InfoSalle y es una plataforma académica que va más allá de notas y está enfocada en la información que va dirigida a los padres A diferencia de la mayoría de las plataformas académicas, son de notas y seguimientos académicos del estudiante Nuestro producto hará esa diferencia y ayudará a tener una información más clara y a tiempo.
 
+
+
