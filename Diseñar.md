@@ -1,6 +1,7 @@
 # HISTORIAS DE USUARIO Y CRITERIOS DE ACEPTACION 
 
 ![WhatsApp Image 2020-08-04 at 10 11 05 PM](https://user-images.githubusercontent.com/65775748/89341939-59ed6e80-d6a2-11ea-9b95-524ea047bd97.jpeg)
+![1](https://user-images.githubusercontent.com/65775748/89745976-59484400-dab7-11ea-9775-36f0edeb62e0.PNG)
 
 ![WhatsApp Image 2020-08-04 at 10 11 05 PM (3)](https://user-images.githubusercontent.com/65775748/89341942-5a860500-d6a2-11ea-8089-1f58784b37fe.jpeg)
 
