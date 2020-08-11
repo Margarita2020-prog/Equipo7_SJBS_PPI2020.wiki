@@ -18,6 +18,9 @@
 # PROTOTIPO DE BAJA FIDELIDAD
 https://marvelapp.com/prototype/128ddbij/screen/71647413
 
+# PROTOTIPO DE ALTA FIDELIDAD
+https://marvelapp.com/prototype/128ddbij/screen/71647413
+
 # VALIDACIÓN DE USUARIOS
 ![](https://i.ibb.co/Ss356PS/Captura.png)
 
