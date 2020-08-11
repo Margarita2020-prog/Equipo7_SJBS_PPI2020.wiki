@@ -22,3 +22,4 @@ https://marvelapp.com/prototype/128ddbij/screen/71647413
 ![](https://i.ibb.co/Ss356PS/Captura.png)
 
 # FLUJO DE TARES POR FUNCIONALIDAD
+![](https://i.ibb.co/9qXYQHK/funciones.png)
