@@ -25,4 +25,10 @@ https://marvelapp.com/prototype/128ddbij/screen/71647413
 ![](https://i.ibb.co/Ss356PS/Captura.png)
 
 # FLUJO DE TAREAS POR FUNCIONALIDAD
-![](https://i.ibb.co/9qXYQHK/funciones.png)
+![](https://i.ibb.co/FBq06y2/1.png)
+
+![](https://i.ibb.co/p274vQH/2.png)
+
+![](https://i.ibb.co/pnB656q/3.png)
+
+![](https://i.ibb.co/BV9ZsZ7/4.png)
