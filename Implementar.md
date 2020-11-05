@@ -1,10 +1,9 @@
 1. Implementación en el Frontend haciendo uso de ReactJS evidenciando la navegación de acuerdo con los prototipos de alta fidelidad
 
-[Peticiones](https://k5edl.csb.app/)
+https://equipo7-sjbs-ppi-2020.vercel.app/
 
-[Notas](https://ukf8p.csb.app/)
+https://codesandbox.io/s/unificacion-zd0sv
 
-[Periodo 2](https://ykgfk.csb.app/)
 
 2. Modelo Entidad-Relación
 3. Definir los servicios del Backend que se deben implementar de acuerdo con las reglas de negocio
