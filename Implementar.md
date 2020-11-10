@@ -10,7 +10,11 @@ https://codesandbox.io/s/unificacion-zd0sv
 ![Entidad Relacion](https://user-images.githubusercontent.com/65775748/98714936-7d861c00-2357-11eb-9bf8-d5513c7cfaf1.PNG)
 
 3. Definir los servicios del Backend que se deben implementar de acuerdo con las reglas de negocio
+
 4. Modelo Lógico
+
+![Modelo logico](https://user-images.githubusercontent.com/65775748/98720797-99d98700-235e-11eb-9a9c-b953e43a80dd.PNG)
+
 5. Construcción de la BD haciendo uso de MySQL
 6. Servicios principales - Backend
 
