@@ -6,6 +6,9 @@ https://codesandbox.io/s/unificacion-zd0sv
 
 
 2. Modelo Entidad-Relación
+
+
+
 3. Definir los servicios del Backend que se deben implementar de acuerdo con las reglas de negocio
 4. Modelo Lógico
 5. Construcción de la BD haciendo uso de MySQL
