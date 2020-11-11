@@ -17,5 +17,7 @@ https://codesandbox.io/s/unificacion-zd0sv
 
 ### 5. Construcción de la BD haciendo uso de MySQL
 
+![Construcción de la BD](https://github.com/Margarita2020-prog/Equipo7_SJBS_PPI2020/blob/master/infosalle.sql)
+
 ### 6. Servicios principales - Backend
 
