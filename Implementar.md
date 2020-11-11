@@ -16,5 +16,6 @@ https://codesandbox.io/s/unificacion-zd0sv
 ![Modelo logico](https://user-images.githubusercontent.com/65775748/98720797-99d98700-235e-11eb-9a9c-b953e43a80dd.PNG)
 
 ### 5. Construcción de la BD haciendo uso de MySQL
+
 ### 6. Servicios principales - Backend
 
