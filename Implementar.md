@@ -11,6 +11,7 @@ https://codesandbox.io/s/unificacion-zd0sv
 
 ### 3. Definir los servicios del Backend que se deben implementar de acuerdo con las reglas de negocio
 ![](https://github.com/Margarita2020-prog/Equipo7_SJBS_PPI2020/blob/master/WhatsApp%20Image%202020-11-20%20at%2022.01.16.jpeg)
+![](https://github.com/Margarita2020-prog/Equipo7_SJBS_PPI2020/blob/master/WhatsApp%20Image%202020-11-20%20at%2022.02.47.jpeg)
 
 ### 4. Modelo Lógico
 
