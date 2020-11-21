@@ -13,6 +13,7 @@ https://codesandbox.io/s/unificacion-zd0sv
 ![](https://github.com/Margarita2020-prog/Equipo7_SJBS_PPI2020/blob/master/WhatsApp%20Image%202020-11-20%20at%2022.01.16.jpeg)
 ![](https://github.com/Margarita2020-prog/Equipo7_SJBS_PPI2020/blob/master/WhatsApp%20Image%202020-11-20%20at%2022.02.47.jpeg)
 ![](https://github.com/Margarita2020-prog/Equipo7_SJBS_PPI2020/blob/master/WhatsApp%20Image%202020-11-20%20at%2022.03.20.jpeg)
+![](https://github.com/Margarita2020-prog/Equipo7_SJBS_PPI2020/blob/master/WhatsApp%20Image%202020-11-20%20at%2022.04.13.jpeg)
 
 ### 4. Modelo Lógico
 
