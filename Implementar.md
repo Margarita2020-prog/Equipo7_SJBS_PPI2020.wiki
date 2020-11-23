@@ -18,7 +18,7 @@ https://codesandbox.io/s/unificacion-zd0sv
 
 ### 4. Modelo Lógico
 
-![Modelo logico](https://user-images.githubusercontent.com/65775748/98720797-99d98700-235e-11eb-9a9c-b953e43a80dd.PNG)
+![sistema nervioso (1)](https://user-images.githubusercontent.com/65775748/100016832-06657480-2da8-11eb-95be-5887601c24ff.png)
 
 ### 5. Construcción de la BD haciendo uso de MySQL
 
