@@ -7,7 +7,7 @@ https://codesandbox.io/s/unificacion-zd0sv
 
 ### 2. Modelo Entidad-Relación
 
-
+![](https://github.com/Margarita2020-prog/Equipo7_SJBS_PPI2020/blob/master/WhatsApp%20Image%202020-11-24%20at%2012.37.09.jpeg)
 
 ### 3. Definir los servicios del Backend que se deben implementar de acuerdo con las reglas de negocio
 
