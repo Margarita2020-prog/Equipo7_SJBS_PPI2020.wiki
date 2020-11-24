@@ -7,7 +7,7 @@ https://codesandbox.io/s/unificacion-zd0sv
 
 ### 2. Modelo Entidad-Relación
 
-![Entidad Relacion](https://user-images.githubusercontent.com/65775748/98714936-7d861c00-2357-11eb-9bf8-d5513c7cfaf1.PNG)
+
 
 ### 3. Definir los servicios del Backend que se deben implementar de acuerdo con las reglas de negocio
 
