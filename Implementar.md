@@ -13,7 +13,7 @@ https://codesandbox.io/s/unificacion-zd0sv
 
 ![](https://github.com/Margarita2020-prog/Equipo7_SJBS_PPI2020/blob/master/WhatsApp%20Image%202020-11-23%20at%2018.40.34.jpeg)
 ![](https://github.com/Margarita2020-prog/Equipo7_SJBS_PPI2020/blob/master/WhatsApp%20Image%202020-11-23%20at%2018.43.35.jpeg)
-
+![](https://github.com/Margarita2020-prog/Equipo7_SJBS_PPI2020/blob/master/WhatsApp%20Image%202020-11-23%20at%2018.45.28.jpeg)
 ### 4. Modelo Lógico
 
 ![sistema nervioso (1)](https://user-images.githubusercontent.com/65775748/100016832-06657480-2da8-11eb-95be-5887601c24ff.png)
